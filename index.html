@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Task 2 - HTML CSS JS</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+  <h1>Task 2 Demo</h1>
+
+  <!-- 1. Navigation -->
+  <section class="navigation">
+    <nav>
+      <h2>Navigation</h2>
+      <p>Home | About | Contact</p>
+    </nav>
+  </section>
+
+  <!-- 2. Contact Form -->
+  <section class="contact-form">
+    <h2>Contact Us</h2>
+    <form id="contactForm">
+      <input type="text" id="name" placeholder="Name" required>
+      <input type="email" id="email" placeholder="Email" required>
+      <button type="submit">Submit</button>
+    </form>
+  </section>
+
+  <!-- 3. To-Do List -->
+  <section class="todo">
+    <h2>To-Do List</h2>
+    <input type="text" id="taskInput" placeholder="Enter a task">
+    <button onclick="addTask()">Add</button>
+    <ul id="taskList"></ul>
+  </section>
+
+  <!-- 4. Responsive Layout -->
+  <section class="container">
+    <main>
+      <h2>Responsive Layout</h2>
+      <p>This area adjusts for screen size using CSS Grid.</p>
+    </main>
+  </section>
+
+  <script src="script.js"></script>
+</body>
+</html>
